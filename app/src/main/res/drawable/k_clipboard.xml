@@ -1,0 +1,5 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <!-- The board, open at the top for the clip, with two lines cut out of it -->
+    <path android:fillColor="#FFFFFF" android:fillType="evenOdd" android:pathData="M7.6,4.95V6.1A2.65,2.65 0 0 0 10.25,8.75H13.75A2.65,2.65 0 0 0 16.4,6.1V4.95A3.3,3.3 0 0 1 19.55,8.25V17.2A3.35,3.35 0 0 1 16.2,20.55H7.8A3.35,3.35 0 0 1 4.45,17.2V8.25A3.3,3.3 0 0 1 7.6,4.95zM8.75,11.75H14.65A0.45,0.45 0 0 1 14.65,12.65H8.75A0.45,0.45 0 0 1 8.75,11.75zM8.75,14.95H12.5A0.45,0.45 0 0 1 12.5,15.85H8.75A0.45,0.45 0 0 1 8.75,14.95z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M10.25,3.45H13.75A1.95,1.95 0 0 1 15.7,5.4V6.1A1.95,1.95 0 0 1 13.75,8.05H10.25A1.95,1.95 0 0 1 8.3,6.1V5.4A1.95,1.95 0 0 1 10.25,3.45z" />
+</vector>

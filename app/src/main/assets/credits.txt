@@ -1,0 +1,8 @@
+Avro Phonetic rules: jsAvroPhonetic by Rifat Nabi, © OmicronLab, Mozilla Public License 1.1. The converted rules are in this app's avro.txt; the licence is at mozilla.org/MPL.
+Banglish spellings and text: Dakshina dataset, Google Research, CC BY-SA 4.0, built from Wikipedia text (CC BY-SA 3.0).
+Word frequencies: FrequencyWords by Hermit Dave, CC BY-SA 4.0, from OpenSubtitles.
+Everyday sentences for word prediction: OpenSubtitles (opensubtitles.org) by way of the OPUS collection, and Tatoeba (tatoeba.org), CC BY 2.0.
+The dictionary files made from these are shared under CC BY-SA 4.0.
+Emoji list: unicode-emoji-json by Mu-An Chiou, MIT licence. Icons: partly Material Icons by Google, Apache License 2.0.
+English spelling: word-list by Sindre Sorhus, MIT licence.
+Bangla letters on the keys: SolaimanLipi by Solaiman Karim, SIL Open Font License (scripts.sil.org/OFL).
