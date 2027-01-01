@@ -2,6 +2,17 @@
 
 An Android keyboard for Bangla: Avro Phonetic with Banglish suggestions, Probhat, National and a Bijoy-style layout, English, next-word prediction and a clipboard manager. It has no internet permission.
 
+## Download
+
+**[Download Onuronon.apk](https://github.com/ShishirAcharjee/onuronon-keyboard/raw/main/download/Onuronon.apk)** (version 0.10, Android 7 or newer)
+
+1. Open the file on your phone and allow installing from your browser if asked.
+2. Open অনুরণন and follow its two steps: turn the keyboard on, then select it.
+
+Updates install over the old version and keep your learned words and clips. Made by Shishir (শিশির).
+
+## Code
+
 - `app/src/main/java/com/banglakeyboard/engine`: typing logic, plain Kotlin, no Android code
 - `app/src/main/java/com/banglakeyboard/ime`: the keyboard itself
 - `tools`: builds the dictionary files in `app/src/main/assets`
